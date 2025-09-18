@@ -13,6 +13,7 @@ public class DBConnection {
 
     static {
         try {
+            //load the driver
             Class.forName(driver);
         } catch (ClassNotFoundException e) {
             System.out.println(e.getMessage());

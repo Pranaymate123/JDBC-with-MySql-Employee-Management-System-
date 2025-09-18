@@ -9,8 +9,8 @@ import java.util.Scanner;
 
 public class Main {
 
-    private  static final  DepartmentService departmentService=new DepartmentServiceImpl();
-    private  static final EmployeeService employeeService =new EmployeeServiceImpl();
+    private  static final  DepartmentService departmentService= new DepartmentServiceImpl();
+    private  static final EmployeeService employeeService = new EmployeeServiceImpl();
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
 

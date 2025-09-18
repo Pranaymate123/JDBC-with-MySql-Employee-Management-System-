@@ -79,6 +79,7 @@ public class EmployeeDao {
             preparedStatement.setDouble(2,employee.getSalary());
             preparedStatement.setInt(3,employee.getDeptId());
             preparedStatement.setInt(4,employee.getEmpId());
+
             res=preparedStatement.executeUpdate();
         }catch (SQLException ex)
         {
